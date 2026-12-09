@@ -7,7 +7,7 @@
 
 Sample API implementation for fictional NodeTours tour operator company.
 
-If you like it / used it, check https://github.com/przemekulik/boldly
+If you liked it / used it, check https://github.com/przemekulik/boldly
 
 ## Using NodeTours
 
